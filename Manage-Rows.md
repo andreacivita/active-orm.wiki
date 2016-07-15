@@ -6,7 +6,7 @@ Fetching data from database will produce a ResultSet. The big disadvantage of Re
 
 For example, we suppose that our record has this schema:
 
-`productID   | int <br>`
+`productID   | int `<br>
 
 `productName | varchar`
 
