@@ -1,4 +1,4 @@
-## [Home](https://github.com/andreacivita/liorm/wiki)
+## [Home](https://github.com/andreacivita/active-orm/wiki)
 #### [Install & Configuration](https://github.com/andreacivita/active-orm/wiki/Install-&-Configuration)
 #### [Creating DbTable class](https://github.com/andreacivita/active-orm/wiki/Creating-DbTable-class)
 #### [DML Operations](https://github.com/andreacivita/active-orm/wiki/DML-Operations)
