@@ -9,5 +9,5 @@ This wiki is organized in 5 main section:<br>
 2. [Creating DbTable class](https://github.com/andreacivita/active-orm/wiki/Creating-DbTable-class)
 3. [Insert, Update & Delete from DbTable (DML Operations)](https://github.com/andreacivita/active-orm/wiki/DML-Operations)
 4. [Select from DbTable and joined DbTable](https://github.com/andreacivita/active-orm/wiki/Select-Queries)
-5. [Manage your Rows](#)
+5. [Manage your Rows](https://github.com/andreacivita/active-orm/wiki/Manage-Rows)
 5. [Other operations](https://github.com/andreacivita/active-orm/wiki/Other-operations)
