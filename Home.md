@@ -5,9 +5,9 @@ Using Active ORM is very simple and fast, and doesn't need advanced coding skill
 
 This wiki is organized in 5 main section:<br>
 
-1. [Install & Configuration](https://github.com/andreacivita/liorm/wiki/Install-&-Configuration)
-2. [Creating DbTable class](https://github.com/andreacivita/liorm/wiki/Creating-DbTable-class)
-3. [Insert, Update & Delete from DbTable (DML Operations)](https://github.com/andreacivita/liorm/wiki/DML-Operations)
-4. [Select from DbTable and joined DbTable](https://github.com/andreacivita/liorm/wiki/Select-Queries)
+1. [Install & Configuration](https://github.com/andreacivita/active-orm/wiki/Install-&-Configuration)
+2. [Creating DbTable class](https://github.com/andreacivita/active-orm/wiki/Creating-DbTable-class)
+3. [Insert, Update & Delete from DbTable (DML Operations)](https://github.com/andreacivita/active-orm/wiki/DML-Operations)
+4. [Select from DbTable and joined DbTable](https://github.com/andreacivita/active-orm/wiki/Select-Queries)
 5. [Manage your Rows](#)
-5. [Other operations](https://github.com/andreacivita/liorm/wiki/Other-operations)
+5. [Other operations](https://github.com/andreacivita/active-orm/wiki/Other-operations)
