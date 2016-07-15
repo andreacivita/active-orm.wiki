@@ -18,4 +18,8 @@ Done this, Active ORM is now ready to work with your project. You can also enabl
 
 `Active-ORM.DEVELOPMENT_MODE=true;`<br>
 
-*DBMS must be provided in these form: "mysql","sqlite","postgresql"
+*DBMS must be provided in these form: 
+
+1)`mysql`<br>
+2)`sqlite`<br>
+3)`postgresql`<br>
