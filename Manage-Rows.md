@@ -32,10 +32,10 @@ The 2nd and 3rd disadvantages are very effective if we have to manage a record c
 
 Active ORM provides you Row object. This object represent the table's row, and must be declared in this way:
 
-`public class ProductRow extends Row {`<br>
-`int productID;`<br>
-`String productName;`<br>
-``<br>
+`public class ProductRow extends Row {` <br>
+`int productID;` <br>
+`String productName;` <br>
+`}`<br>
 We also define Row's dbtable and what is primary key.
 `public ProductRow(){`<br>
 `dbtable = new ProductTable();`<br>
