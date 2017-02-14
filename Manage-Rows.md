@@ -50,6 +50,7 @@ So, once we have declared our row, we can populate it in a very simple way, usin
 `ProductRow product1 = new ProductRow()`<br>
 `product1.populate(rs);`<br>
 
+N.B. Populate() works only with 1 Result! If you need to populate more rows, you have to create an array of rows.
 N.B. Populate() require a ResultSet. See javadoc for more information
 
 Once we have populated our row, we can access to data stored in calling row.attrib.
